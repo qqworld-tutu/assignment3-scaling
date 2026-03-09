@@ -1,0 +1,162 @@
+[
+  {
+    "parameters": 21233664,
+    "compute_budget": 1e+16,
+    "final_loss": 6.221715927124023,
+    "d_model": 384,
+    "num_layers": 12,
+    "num_heads": 6,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 31457280,
+    "compute_budget": 1e+16,
+    "final_loss": 6.34467887878418,
+    "d_model": 512,
+    "num_layers": 10,
+    "num_heads": 8,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 49152000,
+    "compute_budget": 1e+16,
+    "final_loss": 6.520396709442139,
+    "d_model": 640,
+    "num_layers": 10,
+    "num_heads": 10,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 56623104,
+    "compute_budget": 1e+16,
+    "final_loss": 6.542544841766357,
+    "d_model": 768,
+    "num_layers": 8,
+    "num_heads": 12,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 21233664,
+    "compute_budget": 3e+16,
+    "final_loss": 5.4783854484558105,
+    "d_model": 384,
+    "num_layers": 12,
+    "num_heads": 6,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 31457280,
+    "compute_budget": 3e+16,
+    "final_loss": 5.460485458374023,
+    "d_model": 512,
+    "num_layers": 10,
+    "num_heads": 8,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 49152000,
+    "compute_budget": 3e+16,
+    "final_loss": 5.5468058586120605,
+    "d_model": 640,
+    "num_layers": 10,
+    "num_heads": 10,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 56623104,
+    "compute_budget": 3e+16,
+    "final_loss": 5.482842445373535,
+    "d_model": 768,
+    "num_layers": 8,
+    "num_heads": 12,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 21233664,
+    "compute_budget": 1e+17,
+    "final_loss": 4.421844482421875,
+    "d_model": 384,
+    "num_layers": 12,
+    "num_heads": 6,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 31457280,
+    "compute_budget": 1e+17,
+    "final_loss": 4.4326581954956055,
+    "d_model": 512,
+    "num_layers": 10,
+    "num_heads": 8,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 49152000,
+    "compute_budget": 1e+17,
+    "final_loss": 4.497827529907227,
+    "d_model": 640,
+    "num_layers": 10,
+    "num_heads": 10,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 56623104,
+    "compute_budget": 1e+17,
+    "final_loss": 4.573589324951172,
+    "d_model": 768,
+    "num_layers": 8,
+    "num_heads": 12,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 21233664,
+    "compute_budget": 3e+17,
+    "final_loss": 3.9690098762512207,
+    "d_model": 384,
+    "num_layers": 12,
+    "num_heads": 6,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 31457280,
+    "compute_budget": 3e+17,
+    "final_loss": 3.9857046604156494,
+    "d_model": 512,
+    "num_layers": 10,
+    "num_heads": 8,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 49152000,
+    "compute_budget": 3e+17,
+    "final_loss": 3.969485282897949,
+    "d_model": 640,
+    "num_layers": 10,
+    "num_heads": 10,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  },
+  {
+    "parameters": 56623104,
+    "compute_budget": 3e+17,
+    "final_loss": 4.079082012176514,
+    "d_model": 768,
+    "num_layers": 8,
+    "num_heads": 12,
+    "batch_size": 128,
+    "learning_rate": 0.0004
+  }
+]
