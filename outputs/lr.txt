@@ -1,0 +1,6 @@
+lr 0.0001 {'loss': 7.082827568054199, 'total_flops_used': 5.363e+16}
+lr 0.0002 {'loss': 6.906037330627441, 'total_flops_used': 5.363e+16}
+lr 0.0004 {'loss': 6.633265495300293, 'total_flops_used': 5.363e+16}
+lr 0.0008 {'loss': 6.33978796005249, 'total_flops_used': 5.363e+16}
+lr 0.001 {'loss': 6.46092414855957, 'total_flops_used': 5.363e+16}
+BEST_LR = 0.0008 loss= 6.33978796005249

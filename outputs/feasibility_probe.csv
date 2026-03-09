@@ -1,0 +1,22 @@
+d_model,num_layers,num_heads,N,ok,resp
+512,8,8,25165824,True,"{'loss': 10.536376953125, 'total_flops_used': 3480000000000000.0}"
+512,10,8,31457280,True,"{'loss': 10.546582221984863, 'total_flops_used': 3490000000000000.0}"
+512,12,8,37748736,True,"{'loss': 10.54385757446289, 'total_flops_used': 3500000000000000.0}"
+512,16,8,50331648,True,"{'loss': 10.547321319580078, 'total_flops_used': 3510000000000000.0}"
+512,20,8,62914560,True,"{'loss': 10.52108097076416, 'total_flops_used': 3520000000000000.0}"
+512,24,8,75497472,False,{'message': 'Training job failed. Please try again.'}
+640,8,10,39321600,True,"{'loss': 10.547591209411621, 'total_flops_used': 3530000000000000.0}"
+640,10,10,49152000,True,"{'loss': 10.537196159362793, 'total_flops_used': 3540000000000000.0}"
+640,12,10,58982400,True,"{'loss': 10.535924911499023, 'total_flops_used': 3550000000000000.0}"
+640,16,10,78643200,True,"{'loss': 10.542081832885742, 'total_flops_used': 3560000000000000.0}"
+640,20,10,98304000,False,{'message': 'Training job failed. Please try again.'}
+768,8,12,56623104,True,"{'loss': 10.534818649291992, 'total_flops_used': 3570000000000000.0}"
+768,10,12,70778880,True,"{'loss': 10.542098999023438, 'total_flops_used': 3580000000000000.0}"
+768,12,12,84934656,True,"{'loss': 10.529961585998535, 'total_flops_used': 3590000000000000.0}"
+768,16,12,113246208,False,{'message': 'Training job failed. Please try again.'}
+896,8,14,77070336,True,"{'loss': 10.536552429199219, 'total_flops_used': 3600000000000000.0}"
+896,10,14,96337920,True,"{'loss': 10.53038215637207, 'total_flops_used': 3610000000000000.0}"
+896,12,14,115605504,False,{'message': 'Training job failed. Please try again.'}
+1024,8,16,100663296,True,"{'loss': 10.54116439819336, 'total_flops_used': 3620000000000000.0}"
+1024,10,16,125829120,True,"{'loss': 10.537141799926758, 'total_flops_used': 3630000000000000.0}"
+1024,12,16,150994944,False,{'message': 'Training job failed. Please try again.'}
